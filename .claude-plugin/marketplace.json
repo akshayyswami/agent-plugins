@@ -1,0 +1,17 @@
+{
+  "name": "agent-plugins",
+  "owner": { "name": "Akshay Swaminathan" },
+  "description": "Claude Code plugins that check their own claims: each one ships a measured number and planted faults in CI.",
+  "plugins": [
+    {
+      "name": "ats-resume-tailor",
+      "source": { "source": "github", "repo": "akshayyswami/ats-resume-tailor", "ref": "v0.1.2" },
+      "description": "Tailor a resume to a job description from verified evidence. The agent drafts, the command checks every claim and every PDF."
+    },
+    {
+      "name": "agent-capability-scanner",
+      "source": { "source": "github", "repo": "akshayyswami/agent-capability-scanner", "ref": "v0.1.0" },
+      "description": "Find the paths from text an agent reads to what its code lets it do, then check each one."
+    }
+  ]
+}
