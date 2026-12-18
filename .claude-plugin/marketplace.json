@@ -10,7 +10,7 @@
     },
     {
       "name": "agent-capability-scanner",
-      "source": { "source": "github", "repo": "akshayyswami/agent-capability-scanner", "ref": "v0.1.0" },
+      "source": { "source": "github", "repo": "akshayyswami/agent-capability-scanner", "ref": "v0.1.1" },
       "description": "Find the paths from text an agent reads to what its code lets it do, then check each one."
     }
   ]
