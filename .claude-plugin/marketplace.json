@@ -12,6 +12,11 @@
       "name": "agent-capability-scanner",
       "source": { "source": "github", "repo": "akshayyswami/agent-capability-scanner", "ref": "v0.1.1" },
       "description": "Find the paths from text an agent reads to what its code lets it do, then check each one."
+    },
+    {
+      "name": "aws-diagram-generator",
+      "source": { "source": "github", "repo": "akshayyswami/aws-diagram-generator", "ref": "v0.1.1" },
+      "description": "Draw a CloudFormation, SAM or synthesized CDK template as an editable draw.io diagram, with VPC, availability zone and subnet frames."
     }
   ]
 }
